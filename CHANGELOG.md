@@ -1,6 +1,6 @@
 # Changelog
 
-## [Version 1.5.1](https://github.com/dataiku/dss-plugin-sharepoint-online/releases/tag/v1.5.1) - Feature release - 2026-12-14
+## [Version 1.6.0](https://github.com/dataiku/dss-plugin-sharepoint-online/releases/tag/v1.6.0) - Feature release - 2026-12-14
 
 - Removed PYTHON38
 
